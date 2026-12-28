@@ -1,0 +1,77 @@
+Saffron Courtyard Restaurant
+A fictional restaurant for student projects. All prices are in Pakistani rupees (Rs) and include tax.
+Times are Pakistan Standard Time.
+
+About
+- Pakistani and continental family restaurant, Block 4, Clifton, Karachi (fictional address).
+- Services: dine-in, table reservations and home delivery. All meat is halal. No alcohol is served.
+- Payment: cash or card at the restaurant; cash on delivery for home orders.
+
+Opening Hours
+- Saturday to Thursday: open 12:00 to 23:00. Last delivery order 22:15. Last reservation start 21:30.
+- Friday: open 14:00 to 23:00. Last delivery order 22:15. Last reservation start 21:30.
+
+Menu: Starters
+- S1 Chicken corn soup: Rs 450 (allergens: egg)
+- S2 Vegetable spring rolls (6): Rs 550 (allergens: gluten, soy)
+- S3 Dahi baray: Rs 400 (allergens: dairy)
+- S4 Fish fingers (8): Rs 950 (allergens: fish, gluten, egg)
+
+Menu: Mains
+- M1 Chicken karahi (half): Rs 1,400 (allergens: dairy)
+- M2 Mutton karahi (half): Rs 2,600 (allergens: dairy)
+- M3 Chicken biryani (single): Rs 550 (allergens: dairy)
+- M4 Daal makhani (vegetarian): Rs 700 (allergens: dairy)
+- M5 Grilled chicken with vegetables: Rs 1,250 (allergens: dairy)
+- M6 Beef burger with fries: Rs 900 (allergens: gluten, dairy, egg)
+- M7 Vegetable Alfredo pasta: Rs 1,100 (allergens: gluten, dairy)
+
+Menu: Barbecue and Breads
+- B1 Chicken tikka (quarter): Rs 500 (allergens: dairy)
+- B2 Seekh kebab, beef (4): Rs 900 (allergens: none listed)
+- B3 Malai boti (8 pieces): Rs 950 (allergens: dairy)
+- R1 Tandoori roti: Rs 40 (allergens: gluten)
+- R2 Garlic naan: Rs 180 (allergens: gluten, dairy)
+
+Menu: Desserts and Drinks
+- D1 Gulab jamun (4): Rs 350 (allergens: dairy, gluten)
+- D2 Kheer: Rs 300 (allergens: dairy, nuts)
+- D3 Chocolate brownie: Rs 500 (allergens: gluten, dairy, egg)
+- K1 Mint margarita: Rs 350 (allergens: none listed)
+- K2 Sweet or salted lassi: Rs 300 (allergens: dairy)
+- K3 Soft drink (345 ml): Rs 150 (allergens: none listed)
+- K4 Mineral water (500 ml): Rs 80 (allergens: none listed)
+
+Delivery
+- Clifton: Rs 100 fee, 30 to 40 minutes
+- DHA: Rs 150 fee, 35 to 50 minutes
+- Saddar: Rs 200 fee, 40 to 55 minutes
+- PECHS: Rs 250 fee, 45 to 60 minutes
+- No delivery to other areas.
+- Minimum order is Rs 800 before the delivery fee.
+- Maximum quantity is 20 of any one item. Larger orders must be arranged with the manager.
+
+Tables
+- Tables 1, 2, 3: seats 2, indoor
+- Tables 4, 5, 6, 7: seats 4, indoor
+- Tables 8, 9: seats 6, family hall
+- Table 10: seats 10, private room
+Reservation Policy
+- Each booking holds one table for 90 minutes. Bookings on the same table must not overlap.
+- The first start time is the opening time. Customers can book up to 30 days ahead.
+- Assign the smallest free table that fits the party. Tables are not joined. Parties above 10 must contact the manager.
+- Tables are held for 15 minutes after the start time.
+- Cancel at least 2 hours ahead. There is no booking fee.
+- Last reservation start: 21:30.
+
+Orders, Cancellations and Complaints
+- An order is placed only after the customer confirms the items, total and address.
+- Orders can be cancelled within 5 minutes of confirmation.
+- Complaints need a valid Order ID and should be made within 24 hours of the order. A manager reviews them within 2 working days.
+- The agent records complaints but cannot promise or approve refunds, discounts or free items.
+
+Common Questions
+- Vegetarian food: S2, S3, M4 and M7, plus breads, desserts D1 to D3, and drinks. (Note: D3 contains egg.)
+- Allergies: the kitchen handles nuts, gluten, dairy, egg, fish and soy, so no dish can be guaranteed allergen-free.
+- Parking: free parking for dine-in guests.
+- Anything not covered here: the agent should say it does not know and suggest asking the manager.
